@@ -1,0 +1,28 @@
+Software Engineering - TSIS #01 - Demo Information
+Student: Alibek Bayandiyev
+
+Public HTTPS URL: NOT DEPLOYED
+Hosting platform: InfinityFree selected; account/subdomain/upload not yet completed.
+Final source commit: c50cb9f (documentation/privacy state)
+Code privacy-removal commit: 64f0d7d
+Launch date: NOT AVAILABLE — no launch has occurred.
+
+Test credentials: Not applicable. The website has no authentication or login.
+
+Known limitations:
+- Website has not been deployed; no public URL is available.
+- Firefox and Safari have not been verified.
+- Real phones/tablets, screen readers and another-person user testing remain pending.
+- Russian and Kazakh translations need fluent human review.
+- Full six-exchange AI transcript evidence is missing.
+- Original approved Task #01–03 source documents/editable UML files need to be included in the final package.
+- Hobbies, completed subjects and future plans are omitted until the author provides confirmed information.
+- The personal phone number was removed before publication at the author's request; Contact displays only its heading.
+
+Local preview:
+1. Extract 02_Source.zip.
+2. Open a terminal in the source folder.
+3. Run: python3 -m http.server 8000
+4. Open: http://localhost:8000/
+
+Do not submit this file as proof of deployment. Update it after successful InfinityFree publication and public HTTPS verification.

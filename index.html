@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alibek Bayandiyev — Portfolio</title>
+<meta name="description" content="Personal portfolio in Information Technology: academic projects, studied technologies and experience. KBTU.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="ui.skip">Skip to content</a>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="#home" data-i18n="brand">Alibek Bayandiyev</a>
+    <nav id="nav" class="nav" aria-label="Main navigation" data-i18n-aria="ui.nav">
+      <a href="#home" data-i18n="nav.home">Home</a>
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#achievements" data-i18n="nav.achievements">Achievements and Experience</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language" data-i18n-aria="ui.lang">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+      <button type="button" data-lang="kk" aria-pressed="false">KK</button>
+    </div>
+    <button type="button" class="toggle" aria-controls="nav" aria-expanded="false" aria-label="Menu" data-i18n-aria="ui.menu"><span aria-hidden="true">&#9776;</span></button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section id="home" class="hero" aria-labelledby="home-title">
+    <h1 id="home-title" data-i18n="home.title">Alibek Bayandiyev</h1>
+    <p class="lead" data-i18n="home.field">Information Technology student</p>
+    <p data-i18n="home.uni">I study at Kazakh-British Technical University (KBTU).</p>
+    <p data-i18n="home.intro">I study Information Technology at KBTU. This portfolio presents my academic projects, the technologies I have studied and my experience.</p>
+  </section>
+
+  <section id="about" aria-labelledby="about-h">
+    <h2 id="about-h" data-i18n="about.h">About Me</h2>
+    <p data-i18n="about.text">I am an Information Technology student at KBTU. I have studied Python, C++ and SQL and worked on two academic software projects. I also have experience in SMM marketing and targeted advertising, and I took part in regional olympiads in Mathematics, Geography and History.</p>
+    <div class="block">
+      <h3 data-i18n="edu.h">Education</h3>
+      <p data-i18n="edu.entry">Kazakh-British Technical University (KBTU) — Information Technology</p>
+      <p data-i18n="edu.school">School No. 34 named after Momyshuly, Semey — 11 years of study</p>
+    </div>
+    <div class="block" data-requires="hobbies.text" hidden><h3 data-i18n="hobbies.h">Hobbies and Interests</h3><p data-i18n="hobbies.text"></p></div>
+    <div class="block" data-requires="future.text" hidden><h3 data-i18n="future.h">Future Plans</h3><p data-i18n="future.text"></p></div>
+  </section>
+
+  <section id="projects" aria-labelledby="projects-h">
+    <h2 id="projects-h" data-i18n="projects.h">Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <p class="meta" data-i18n="projects.type">Academic project</p>
+        <h3>Smart Campus Room Availability Checker</h3>
+        <p data-requires="projects.p1.desc" data-i18n="projects.p1.desc" hidden></p>
+      </article>
+      <article class="card">
+        <p class="meta" data-i18n="projects.type">Academic project</p>
+        <h3>Family Budget Tracker</h3>
+        <p data-requires="projects.p2.desc" data-i18n="projects.p2.desc" hidden></p>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills" aria-labelledby="skills-h">
+    <h2 id="skills-h" data-i18n="skills.h">Skills — Technologies studied</h2>
+    <ul class="skills"><li>Python</li><li>C++</li><li>SQL</li></ul>
+  </section>
+
+  <section id="achievements" aria-labelledby="ach-h">
+    <h2 id="ach-h" data-i18n="ach.h">Achievements and Experience</h2>
+    <div class="grid">
+      <div class="card"><p data-i18n="ach.oly">Participation in regional olympiads in Mathematics, Geography and History</p></div>
+      <div class="card"><p data-i18n="ach.geo">Regional champion in Geography</p></div>
+      <div class="card"><p data-i18n="ach.smm">Experience in SMM marketing and targeted advertising</p></div>
+    </div>
+    <div class="block" data-requires="certs.text" hidden><h3 data-i18n="certs.h">Certificates and awards</h3><p data-i18n="certs.text"></p></div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h" data-i18n="contact.h">Contact</h2>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <h2 data-i18n="privacy.h">Privacy Statement</h2>
+  <p data-i18n="privacy.text">This website is a personal portfolio created for academic and professional presentation. It does not intentionally collect personal information from visitors. It has no registration, login, contact form, analytics or tracking scripts. The website remembers your selected language only in your own browser, and this setting is not sent to the author. The hosting provider may keep standard technical server logs under its own terms; the author does not add any analytics or tracking tools to this website.</p>
+</footer>
+
+<script src="js/content.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
